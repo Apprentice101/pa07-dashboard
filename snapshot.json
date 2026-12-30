@@ -1,8 +1,8 @@
 {
   "version": "1",
-  "dataAsOf": "2026-12-23",
-  "updatedAt": "2026-12-23T11:06:40.433Z",
-  "exportedAt": "2026-12-23T11:13:15.640Z",
+  "dataAsOf": "2026-12-30",
+  "updatedAt": "2026-12-30T11:29:08.617Z",
+  "exportedAt": "2026-12-30T11:35:22.114Z",
   "districtCode": "PA-07",
   "data": {
     "DISTRICT": {
@@ -80,7 +80,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-01-12",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "high"
       },
       "src-pa-mail-absentee": {
@@ -92,7 +92,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-01-12",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "high"
       },
       "src-pa-dos-voter-id-guidance-2025": {
@@ -104,7 +104,7 @@
         "sourceType": "official-state",
         "hierarchyLevel": 1,
         "dateAccessed": "2026-09-09",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "high"
       },
       "src-pa-dos-mail-ballot-id": {
@@ -250,7 +250,7 @@
         "sourceType": "secondary",
         "hierarchyLevel": 7,
         "dateAccessed": "2026-01-12",
-        "lastVerified": "2026-12-23",
+        "lastVerified": "2026-12-30",
         "confidence": "medium",
         "notes": "Used as district-context/secondary source for PA-07 boundary and previous results. Cross-check against an official map source before public reliance."
       },
@@ -2063,17 +2063,17 @@
       }
     ],
     "LAST_REFRESH": {
-      "id": "run-2026-12-23-pa07-auto",
-      "startedAt": "2026-12-23T11:06:35.853Z",
-      "completedAt": "2026-12-23T11:06:40.433Z",
+      "id": "run-2026-12-30-pa07-auto",
+      "startedAt": "2026-12-30T11:28:56.606Z",
+      "completedAt": "2026-12-30T11:29:08.617Z",
       "triggerType": "scheduled",
-      "sourcesChecked": 15,
+      "sourcesChecked": 16,
       "updatesCreated": 0,
       "conflictsCreated": 0,
       "errors": [],
-      "summary": "Automated refresh completed 2026-12-23 for PA-07. Sources checked: 15. LLM verifications: 8. 5 lastVerified bumps on unchanged sources."
+      "summary": "Automated refresh completed 2026-12-30 for PA-07. Sources checked: 16. LLM verifications: 10. 4 lastVerified bumps on unchanged sources."
     },
-    "NEXT_REFRESH_AT": "2026-12-30T11:06:40.433Z",
+    "NEXT_REFRESH_AT": "2027-01-06T11:29:08.617Z",
     "WEEKLY_REPORT": {
       "id": "wr-pa07-2026-w25",
       "periodStart": "2026-06-03",
